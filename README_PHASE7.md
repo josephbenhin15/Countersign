@@ -1,4 +1,4 @@
-# Countersign — Phase 7: Guarded Simulated Resolution
+# TransactIQ — Phase 7: Guarded Simulated Resolution
 
 Phase 7 adds a guarded, idempotent simulated execution step after a human approval.
 

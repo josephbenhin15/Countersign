@@ -1,6 +1,6 @@
-# Countersign — Phase 8: Observability & Reliability
+# TransactIQ — Phase 8: Observability & Reliability
 
-Phase 8 adds operational visibility to the existing Countersign API.
+Phase 8 adds operational visibility to the existing TransactIQ API.
 
 ## New capabilities
 - Prometheus metrics at `/metrics` (hidden from Swagger schema).
@@ -25,9 +25,9 @@ docker compose up --build
 - Prometheus UI: http://127.0.0.1:9090
 
 In Prometheus, try:
-- `countersign_http_requests_total`
-- `countersign_http_request_duration_seconds_bucket`
-- `countersign_http_requests_in_progress`
+- `transactiq_http_requests_total`
+- `transactiq_http_request_duration_seconds_bucket`
+- `transactiq_http_requests_in_progress`
 
 ## Request correlation
 Send an `X-Request-ID` header with an API request. The same value is returned in the response and included in the structured request log. If omitted, the API generates a UUID.

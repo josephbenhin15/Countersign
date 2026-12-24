@@ -1,4 +1,4 @@
-# Countersign — Phase 4: LangGraph Investigation Workflow
+# TransactIQ — Phase 4: LangGraph Investigation Workflow
 
 Phase 4 adds a multi-agent investigation workflow orchestrated by LangGraph. It builds on the Phase 3 API, PostgreSQL/Redis persistence, and advisory ML prediction endpoint.
 
@@ -55,7 +55,7 @@ The endpoint accepts an optional prediction object for analysis context:
   "prediction": {
     "predicted_failure_type": "ledger_delay",
     "model_probability": 0.82,
-    "model_version": "countersign-rf-v1"
+    "model_version": "transactiq-rf-v1"
   }
 }
 ```

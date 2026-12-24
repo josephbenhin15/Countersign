@@ -1,4 +1,4 @@
-# Countersign — Phase 6: Human Approval Workflow
+# TransactIQ — Phase 6: Human Approval Workflow
 
 Phase 6 adds a persistent human approval workflow for sensitive exception-resolution actions.
 

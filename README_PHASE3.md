@@ -1,4 +1,4 @@
-# Countersign Phase 3 — ML Prediction Engine
+# TransactIQ Phase 3 — ML Prediction Engine
 
 Adds a Random Forest model that predicts one of five simulated payment exception categories:
 network timeout, duplicate event, gateway failure, ledger sync delay, and suspicious anomaly.

@@ -1,6 +1,6 @@
-# Countersign — Autonomous Payment Exception Resolution Platform
+# TransactIQ — Autonomous Payment Exception Resolution Platform
 
-Countersign is a portfolio engineering project for investigating simulated payment exceptions across gateway, bank, and internal ledger event streams. It combines a FastAPI backend, PostgreSQL persistence, Redis caching, an advisory ML classifier, and a LangGraph investigation workflow.
+TransactIQ is a portfolio engineering project for investigating simulated payment exceptions across gateway, bank, and internal ledger event streams. It combines a FastAPI backend, PostgreSQL persistence, Redis caching, an advisory ML classifier, and a LangGraph investigation workflow.
 
 **Current implementation:** Phases 1–4. Payment execution is simulated and no real funds are moved.
 

@@ -1,9 +1,9 @@
-# Countersign — Phase 5: Risk Engine
+# TransactIQ — Phase 5: Risk Engine
 
 Adds deterministic, explainable and versioned risk assessment to the LangGraph workflow.
 
 - Risk score and explainable reasons.
-- Versioned policy: `countersign-risk-policy-v2`.
+- Versioned policy: `transactiq-risk-policy-v2`.
 - Human approval for medium/high risk and ledger repair.
 - ML predictions are advisory and cannot lower risk or authorize execution.
 - New endpoint: `POST /risk-assess/{txid}`.
